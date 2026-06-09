@@ -3,9 +3,32 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
+
+/**
+ * Point d'entrée principal du programme.
+ * Gère l'interface console et permet à l'utilisateur d'interagir
+ * avec le système de gestion de bibliothèque.
+ * 
+ * Fonctionnalités disponibles :
+ * - Afficher, ajouter, supprimer et modifier des livres
+ * - Rechercher un livre (linéaire ou binaire)
+ * - Trier les livres (bubble, selection ou quicksort)
+ * - Emprunter et retourner des livres
+ * - Consulter l'historique des emprunts et les activités récentes
+ */
+
+
 public class Main {
+	
+	// Méthode principale — lance le programme et gère la boucle du menu.
 
 	public static void main(String[] args) {
+		
+	 /**
+     * Affiche la liste complète des livres avec leur numéro, 
+     * leurs informations et leur statut de disponibilité.
+     */
+	
 		 // Initialisation des structures de données
         List<Book> books = new ArrayList<>();
         Bookcase bookcase = new Bookcase();

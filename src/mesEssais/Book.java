@@ -1,5 +1,11 @@
 package mesEssais;
 
+/**
+ * Représente un livre dans la bibliothèque.
+ * Contient les informations essentielles : titre, auteur, ISBN,
+ * année de publication, genre et statut de disponibilité.
+ */
+
 public class Book {
 	 String title;
 	 String author;
@@ -63,6 +69,12 @@ public class Book {
 						 public void setAvailable(boolean available) {
 							 this.available=available;
 						 }
+						 
+/** 
+	* Retourne une représentation textuelle du livre
+	* avec toutes ses informations et son statut.  
+	
+	**/
 						 
 	@Override
 	public String toString() {

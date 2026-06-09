@@ -2,6 +2,12 @@ package mesEssais;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Implémente une pile (stack) pour enregistrer les activités récentes.
+ * Utilise une ArrayList en interne pour simuler le comportement LIFO
+ * (Last In, First Out — dernier entré, premier sorti).
+ */
+
 public class ActivityStack {
 	
 	    private List<String> stack = new ArrayList<>();

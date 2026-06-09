@@ -2,10 +2,19 @@ package mesEssais;
 import java.util.List;
 
 
+/**
+ * Classe principale de gestion de la bibliothèque.
+ * Regroupe toutes les opérations sur la collection de livres :
+ * recherche, tri, ajout, suppression et modification.
+ */
+
 public class Bookcase {
 	
 	
-//=============RECHERCHE LINEAIRE=====================	
+	
+//=============RECHERCHE LINEAIRE PAR TITRE==============================	
+	
+	//recherche un livre par titre en parcourant toute la liste
 	public  Book linearResearchByTitle(List<Book> books,String title) {
 		for(Book book:books) {
 			if(book.getTitle().equals(title)) {
@@ -15,6 +24,10 @@ public class Bookcase {
 		return null;
 	}
 	
+//=============RECHERCHE LINEAIRE PAR AUTHEUR==============================
+	
+   //recherche un livre par auteur en parcourant toute la liste
+	
 	public  Book linearResearchByAuthor(List<Book> books,String author) {
 		for(Book book:books) {
 			if(book.getAuthor().equals(author)) {
@@ -23,6 +36,10 @@ public class Bookcase {
 		}
 		return null;
 	}
+	
+//=============RECHERCHE LINEAIRE PAR ISBN================================
+	
+	//recherche un livre par ISBN en parcourant toute la liste
 	
 	
 	public  Book linearResearchByISBN(List<Book> books,String ISBN) {
@@ -36,7 +53,10 @@ public class Bookcase {
 	
 	
 	
-	//===================TRI A BULLES PAR TITRE=====================
+//===================TRI A BULLES PAR TITRE========================
+	
+	/**
+     * Trie la liste de livres par titre en utilisant le tri à bulles.*/
 	
 	
 	public void bubbleSortByTitle(List<Book> books) {
@@ -55,7 +75,10 @@ public class Bookcase {
 	}
 	
 	
-	//===================TRI A BULLES PAR AUTEUR=====================
+//===================TRI A BULLES PAR AUTEUR=========================
+	
+	/**
+     * Trie la liste de livres par auteur en utilisant le tri à bulles.*/
 	
 	
 		public void bubbleSortByAuthor(List<Book> books) {
@@ -74,7 +97,10 @@ public class Bookcase {
 		}
 		
 		
-		//===================TRI A BULLES PAR ANNEE=====================
+//===================TRI A BULLES PAR ANNEE=======================================
+		
+		/**
+	     * Trie la liste de livres par année en utilisant le tri à bulles.*/
 		
 		
 			public void bubbleSortByYear(List<Book> books) {
@@ -92,7 +118,14 @@ public class Bookcase {
 				}
 			}
 	
+			
+			
+			
+			
 //====================RECHERCHE BINAIRE PAR TITRE=========================
+			
+			 /** Recherche un livre par titre en utilisant la recherche binaire.
+		     * IMPORTANT : la liste doit être triée par titre avant d'appeler cette méthode.*/
 	
 	public Book binarySearchByTitle(List<Book> books, String title) {
 		
@@ -121,6 +154,10 @@ public class Bookcase {
 	
 	//====================RECHERCHE BINAIRE PAR AUTEUR=========================
 	
+	
+	 /** Recherche un livre par auteur en utilisant la recherche binaire.
+     * IMPORTANT : la liste doit être triée par auteur avant d'appeler cette méthode.*/
+	
 		public Book binarySearchByAuthor(List<Book> books, String author) {
 			
 			int debut=0;
@@ -148,6 +185,9 @@ public class Bookcase {
 		
 		//====================RECHERCHE BINAIRE PAR ISBN=========================
 		
+		 /** Recherche un livre par ISBN en utilisant la recherche binaire.
+	     * IMPORTANT : la liste doit être triée par ISBN avant d'appeler cette méthode.*/
+		
 		public Book binarySearchByISBN(List<Book> books, String ISBN) {
 			
 			int debut=0;
@@ -170,7 +210,10 @@ public class Bookcase {
 			return null;
 			
 		}
-	//=======================SELECTION SORT PAR TITRE=========================
+//=======================SELECTION SORT PAR TITRE=========================
+		
+		/**
+	     * Trie la liste de livres par titre en utilisant le tri par sélection.*/
 	
 	void selectionSortByTitle(List<Book> books){
 		int n=books.size();
@@ -191,7 +234,10 @@ public class Bookcase {
 		        }
 	
 	
-	//=======================SELECTION SORT PAR AUTEUR=========================
+//=======================SELECTION SORT PAR AUTEUR=========================
+	
+	/**
+     * Trie la liste de livres par auteur en utilisant le tri par sélection.*/
 	
 	void selectionSortByAuthor(List<Book> books){
 		int n=books.size();
@@ -214,7 +260,10 @@ public class Bookcase {
 	
 	
 	
-	//=======================SELECTION SORT PAR ANNEE=========================
+//=======================SELECTION SORT PAR ANNEE==============================
+	
+	/**
+     * Trie la liste de livres par année en utilisant le tri par sélection.*/
 	
 		void selectionSortByYear(List<Book> books){
 			int n=books.size();
@@ -234,7 +283,10 @@ public class Bookcase {
 			        }
 			        }
 	
-//==========================QUICK SORT BY TITLE================================================
+//==========================QUICK SORT BY TITLE=============================================
+		
+		/**
+	     * Trie la liste de livres par titre en utilisant le quicksort(tri rapide).*/
 	
 	public void quickSortByTitle(List<Book> books, int gauche, int droite) {
 	    if (gauche < droite) {
@@ -270,7 +322,10 @@ public class Bookcase {
 	
 	
 	
-	//==========================QUICK SORT BY AUTHOR================================================
+//==========================QUICK SORT BY AUTHOR===========================================
+	
+	/**
+     * Trie la liste de livres par auteur en utilisant le quicksort(tri rapide).*/
 	
 		public void quickSortByAuthor(List<Book> books, int gauche, int droite) {
 		    if (gauche < droite) {
@@ -305,7 +360,10 @@ public class Bookcase {
 		
 		
 		
-		//==========================QUICK SORT BY YEAR================================================
+//==========================QUICK SORT BY YEAR=============================================
+		
+		/**
+	     * Trie la liste de livres par année en utilisant le quicksort(tri rapide).*/
 		
 			public void quickSortByYear(List<Book> books, int gauche, int droite) {
 			    if (gauche < droite) {
@@ -341,7 +399,10 @@ public class Bookcase {
 		
 	
 	
-	//=========Choix du critère et de l'algorithme par l'utilisateur===========
+//=========Choix du critère et de l'algorithme par l'utilisateur===========
+			
+			/**
+		     * Trie la liste selon l'algorithme et le critère choisis par l'utilisateur.*/	
     
 	public void sort(List<Book> books, String algorithme, String critere) {
 	    // D'abord on trie selon le critère choisi
@@ -367,7 +428,10 @@ public class Bookcase {
 	
 	
 	public void addBook(List<Book> books,String title,String author,String ISBN,String genre,int publication_year){
-	    Book newBook=new Book(title, author,ISBN ,publication_year,genre);
+	    
+		//ajoute un livre dans la liste des livres
+		
+		Book newBook=new Book(title, author,ISBN ,publication_year,genre);
 	    books.add(newBook);
 	        }
 	
@@ -375,7 +439,8 @@ public class Bookcase {
 	
 	public void deleteBook(List<Book> books,String title) {
 		 
-		 
+		 // supprime un livre de la liste des livres
+		
 		 Book book=linearResearchByTitle(books, title);
 		 if(book!=null) {
 		 books.remove(book);
@@ -387,6 +452,9 @@ public class Bookcase {
 	}
 	
 	public void updateBook(List<Book> books, String title, String newAuthor,String newGenre) {
+		
+		//modifie un livre de la liste des livres
+		
 		Book book=linearResearchByTitle(books,title);
 		if(book!=null) {
 			

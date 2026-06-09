@@ -2,6 +2,12 @@ package mesEssais;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Gère l'historique des emprunts sous forme de liste chaînée.
+ * Chaque emprunt est stocké dans un nœud (Node) qui pointe vers le suivant.
+ * Cette structure permet d'ajouter des emprunts sans limite de taille fixe.
+ */
+
 public class BorrowingHistory {
 	
 	// Noeud de la liste chaînée
